@@ -1,0 +1,17 @@
+.env
+.env.\*
+**pycache**/
+_.pyc
+_.pyo
+\*.pyd
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.uv/
+docker-compose\*.yml
+Dockerfile
+.dockerignore
+docs/
+README.md
+.vscode/
+.idea/
